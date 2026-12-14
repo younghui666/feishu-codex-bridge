@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.laisi.bridge.BridgeApplicationTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.293 s -- in com.laisi.bridge.BridgeApplicationTest
