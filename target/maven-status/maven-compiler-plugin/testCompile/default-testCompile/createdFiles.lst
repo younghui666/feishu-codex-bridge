@@ -1,6 +1,0 @@
-com/laisi/bridge/approval/ApprovalServiceTest.class
-com/laisi/bridge/approval/ApprovalServiceTest$ExistingApprovalRecordJdbcTemplate.class
-com/laisi/bridge/memory/MemoryServiceTest.class
-com/laisi/bridge/approval/ApprovalServiceTest$UniqueKeyConflictJdbcTemplate.class
-com/laisi/bridge/task/TaskServiceTest.class
-com/laisi/bridge/BridgeApplicationTest.class
